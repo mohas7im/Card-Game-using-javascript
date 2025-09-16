@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("images/bg1.jpg");
+    background-size: cover;
+    background-position: center;
+
+  
+}
+  .card-container {
+    width: 100%;
+  display: grid;
+  grid-template-columns: repeat(8, 150px);
+  gap: 20px;
+    justify-content: center;
+  align-content: center;
+ 
+
+
+
+}
+.card{
+    margin: auto;
+    
+ 
+}
+.card img{
+    width: 100%;
+    border-radius: 5px;
+    height:250px ;
+    object-fit: cover;
+    cursor: pointer;
+      transition: transform .9s;
+      object-fit: cover;
+  
+}
+.card img:hover{
+  
+     transform: scale(1.1);
+}
